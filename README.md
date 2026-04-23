@@ -54,7 +54,7 @@ Software project to digitize and manage an institutional herbarium:
 ## 🎓 Education
 - **Software Development Technologist** – 2024  
 - **Systems Technician** – 2020  
-- **Systems Engineering** – Ongoing (final year)  
+- **Systems Engineering** – 2026  
 
 ---
 
